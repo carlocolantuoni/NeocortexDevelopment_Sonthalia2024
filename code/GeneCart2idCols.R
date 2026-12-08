@@ -53,8 +53,6 @@ tbl2[,"GeneSymbol"]=sapply(tbl2[,"GeneSymbol"],substr,1,20)
 # colnames(tbl2)=gsub(" ","_",colnames(tbl2))
 # colnames(tbl2)=gsub("-","_",colnames(tbl2))
 
-print(removeDUPgenesymbol)
-
 if(removeDUPgenesymbol){
 tbl2=tbl2[!duplicated(tbl2[,"GeneSymbol"]),]
 print(paste0("removeDUPgenesymbol=TRUE; dropped ",sum(duplicated(tbl2[,"GeneSymbol"]))," duplicated GeneSymbols."))
